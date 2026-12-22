@@ -88,3 +88,7 @@ requirements = requirements.txt
 install_script = install.sh
 managed_services = 
 
+[spoolman]
+server = http://10.10.1.63:80
+sync_rate = 5
+
